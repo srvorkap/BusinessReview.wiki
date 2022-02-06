@@ -1,1 +1,1 @@
-https://github.com/srvorkap/BusinessReview/blob/main/frontend/src/images/BusinessReview.png
+![](https://github.com/srvorkap/BusinessReview/blob/main/frontend/src/images/BusinessReview.png)
