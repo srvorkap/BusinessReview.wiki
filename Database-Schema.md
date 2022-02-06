@@ -1,1 +1,1 @@
-as
+https://github.com/srvorkap/BusinessReview/blob/main/frontend/src/images/BusinessReview.png
