@@ -20,5 +20,4 @@
 
 1. Create review
 2. Read review
-2. Edit review
-3. Delete review
+3. Edit review
