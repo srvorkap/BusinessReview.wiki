@@ -11,7 +11,7 @@
 
 1. Create business
 2. Read business
-3. Edit business
+3. Update business
 4. Delete business
 
 ***
@@ -20,4 +20,4 @@
 
 1. Create review
 2. Read review
-3. Edit review
+3. Update review
