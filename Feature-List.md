@@ -21,3 +21,4 @@
 1. Create review
 2. Read review
 3. Update review
+4. Delete review
